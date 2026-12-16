@@ -8,12 +8,13 @@
 <link rel="preload" as="font" type="font/woff" href="InterTight.woff" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script defer src="site.js"></script>
+<style>.field p strong{font:620 1.23rem/1.38 Tight,Helvetica,Arial,sans-serif;color:var(--dark);letter-spacing:-.01em;display:inline-block;margin-bottom:5px}</style>
 </head>
 <body>
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol><symbol id="plus" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7 10.5h7M10.5 7v7"/></symbol></svg>
 <a class="skip" href="#main">Skip to case study</a>
 <header>
-<div class="wrap bar"><a href="#overview" class="author">Greg Drews<span>.</span></a>
+<div class="wrap bar"><a href="#overview" class="author">Greg Drews</a>
 <nav aria-label="Case study"><a href="#overview" aria-current="location">Overview</a><a href="#process">Process</a><a href="#workflow">Workflow</a><a href="#pilot">Pilot</a></nav>
 <a class="save" href="Greg_Drews_LotJitsu_Product_Design_Portfolio.pdf" download><svg aria-hidden="true"><use href="#download"/></svg>Download PDF</a></div>
 </header>
@@ -30,13 +31,13 @@
 </div>
 <div class="art" aria-label="Mobile product screens" role="group"><div class="orb"></div><img class="camera" alt="Camera view of a red drum kit in LotJitsu" src="capture.webp" fetchpriority="high"><img class="editor" alt="Editing the title and description of the drum kit in lot 5" src="review.webp" fetchpriority="high"></div>
 </div>
-<dl class="facts"><div><dt>My role</dt><dd>Co-founder &amp; COO</dd></div><div><dt>Scope</dt><dd>Product strategy, UX &amp; prototyping</dd></div><div><dt>Platforms</dt><dd>Mobile &amp; desktop</dd></div><div><dt>Validation</dt><dd>5-user pilot</dd></div></dl>
+<dl class="facts"><div><dt>My role</dt><dd>Co-founder &amp; Head of Product</dd></div><div><dt>Scope</dt><dd>Product strategy, UX &amp; prototyping</dd></div><div><dt>Platforms</dt><dd>Mobile &amp; desktop</dd></div><div><dt>Validation</dt><dd>5-user pilot</dd></div></dl>
 </div>
 </section>
 <section id="process" class="wrap space">
 <div class="pair field"><div><div class="kicker">The challenge</div><h2>Keep every photo with the right lot.</h2>
-<p>Picture an auctioneer photographing a chair, its maker’s mark and a split in one leg. Now multiply that by a roomful of furniture. Back at the desk, someone has to match those photos to the right listings, write the descriptions and rename the files for upload.</p>
-<p>I mapped the work from camera to spreadsheet. I decided to keep each lot’s number, photos and draft together from the moment of capture.</p></div>
+<p><strong>Each lot can have several photos.</strong><br>Three photos: a chair, its label and a damaged leg. Then you move to the next item. When it comes time to post the listing, you have hundreds of photos mixed together.</p>
+<p><strong>Start with a single item.</strong><br>I mapped the workflow from camera to spreadsheet. Each lot was a clear unit of effort. The Lot ID, photos, title and description remain together. The team can review and edit all details after they leave the site.</p></div>
 <img src="warehouse.webp" loading="lazy" alt="Illustration of a cataloger photographing an antique chair in a warehouse"></div>
 <div class="prototype">
 <div><div class="kicker">Early prototype</div><h2>One chair, five screens.</h2></div>
@@ -48,9 +49,9 @@
 <div class="steps"><div class="kicker">Mobile workflow</div><h2>Follow one drum kit.</h2>
 <p>See how a cataloger moves from taking photos of lot 5 to downloading a complete auction catalog.</p>
 <div id="choices">
-<div class="selected"><button aria-expanded="true" aria-controls="detail0" data-asset="capture"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg>Capture the lot</button><p id="detail0">A drum kit needs more than one angle. I kept capture in the camera view so a cataloger can take several photos before moving on to the listing.</p></div>
-<div><button aria-expanded="false" aria-controls="detail1" data-asset="review"><svg viewBox="0 0 24 24"><path d="M14 6 18 2l4 4-4 4M14 6 4 16l-1 5 5-1L18 10z"/></svg>Review the draft</button><p id="detail1" hidden>LotJitsu drafts the title and description. I kept the photos above the text so an auctioneer can verify the brand and remove a claim about the wood that the photos can’t confirm.</p></div>
-<div><button aria-expanded="false" aria-controls="detail2" data-asset="confirm"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="m8 12 3 3 5-6"/></svg>Confirm the export</button><p id="detail2" hidden>The catalog contains five lots and 15 photos. I showed the counts, warnings and monthly allowance together so the auctioneer knows what this export will use before agreeing.</p></div>
+<div class="selected"><button aria-expanded="true" aria-controls="detail0" data-asset="capture"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg>Capture different views.</button><p id="detail0">In this example, a user can add different angles to the same item listing.</p></div>
+<div><button aria-expanded="false" aria-controls="detail1" data-asset="review"><svg viewBox="0 0 24 24"><path d="M14 6 18 2l4 4-4 4M14 6 4 16l-1 5 5-1L18 10z"/></svg>Each photo is proof.</button><p id="detail1" hidden>LotJitsu drafts a title and description. Photos are visible above the editable text. The user validates the generated text and makes edits.</p></div>
+<div><button aria-expanded="false" aria-controls="detail2" data-asset="confirm"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="m8 12 3 3 5-6"/></svg>Confirm the export</button><p id="detail2" hidden>The catalog contains five lots and 15 photos. I showed the counts, warnings and monthly allowance together so the user can validate before export.</p></div>
 <div><button aria-expanded="false" aria-controls="detail3" data-asset="download"><svg><use href="#download"/></svg>Download the files</button><p id="detail3" hidden>“Download ZIP” gives the team a spreadsheet and renamed photos for its platform. The auctioneer decides when to upload the package and publish the auction.</p></div>
 </div></div>
 <div class="stage"><button class="zoom" id="screen" data-src="capture.webp" aria-label="Enlarge selected mobile screen"><img src="capture.webp" id="phone" alt="LotJitsu camera view"><span><svg aria-hidden="true"><use href="#plus"/></svg></span></button></div>
@@ -58,7 +59,7 @@
 <section class="wrap space" id="decisions">
 <div class="pair desk">
 <div><div class="kicker">Desktop prototype</div><h2>Which issues should stop an export?</h2><p>In this prototype, lot 12 lacks a required photo. Lot 18 has no reserve price. Blocking both would force an auctioneer to set a price they might have left blank on purpose.</p>
-<p>I separated critical errors from warnings and linked each issue to its lot. That lets the team fix the missing photo and decide whether to act on the warning.</p></div>
+<p>I separated critical errors from warnings and linked each issue to its lot. This allows the team to fix the missing photo and decide whether to act on the warning.</p></div>
 <figure><button class="zoom desktop" data-src="check.png" aria-label="Enlarge the validation prototype"><img loading="lazy" src="check.png" alt="Auction Health Assessment showing four issues, with only one critical error"></button>
 <figcaption>Validation prototype<button class="zoom zoomtxt" data-src="check.png"><svg aria-hidden="true"><use href="#plus"/></svg>View full size</button></figcaption></figure></div>
 <div class="pair handoff"><div><div class="kicker">Product scope</div><h2>Why I changed “Publish” to “Download ZIP”</h2><p>My first wireflow ended with “Publish.” That suggested the auction was going live. The team still had to upload its files to an auction platform.</p><p>I changed the final action to name what the user actually gets. The completion screen confirms the package is ready and offers a download.</p></div>
@@ -66,14 +67,14 @@
 <figcaption>Export prototype<button class="zoom zoomtxt" data-src="package.png"><svg aria-hidden="true"><use href="#plus"/></svg>View full size</button></figcaption></figure></div>
 </section>
 <section id="pilot"><div class="wrap space pair">
-<div><div class="kicker">The pilot</div><h2>Five auctioneers.<br>One week.</h2><p>I led a pilot that covered auction setup through catalog export. The question I wanted to answer was whether an auctioneer could prepare a usable catalog without someone walking them through each step.</p></div>
-<div class="measure"><h3>What I’d measure next</h3>
-<h4>Time per reviewed lot</h4><p>Compare similar batches with and without LotJitsu, including time spent correcting drafts.</p>
-<h4>Independent completion</h4><p>Track where first-time users ask for help and how many reach export on their own.</p>
-<h4>First-pass import success</h4><p>Check whether the files import into the auction platform without manual repairs.</p></div>
+<div><div class="kicker">The pilot</div><h2>Five auctioneers.<br>One week.</h2><p>I led a pilot for licensed auctioneers, that covered auction setup through catalog export. The question to answer was whether an auctioneer could prepare a usable catalog without someone walking them through each step.</p></div>
+<div class="measure"><h3>What we measured next</h3>
+<h4>Time per reviewed lot</h4><p>Compared similar batches with and without LotJitsu, including time spent correcting drafts.</p>
+<h4>Independent completion</h4><p>Tracked where first-time users asked for help and how many reached export on their own.</p>
+<h4>First-pass import success</h4><p>Checked whether files imported into the auction platform without errors.</p></div>
 </div></section>
 </main>
-<footer><div class="wrap"><a class="author" href="#overview">Greg Drews<span>.</span></a><a href="https://www.linkedin.com/in/gregdrews/">LinkedIn</a><a href="https://lotjitsu.com/">LotJitsu.com</a><a href="#overview">Back to top</a></div></footer>
+<footer><div class="wrap"><a class="author" href="#overview">Greg Drews</a><a href="https://www.linkedin.com/in/gregdrews/">LinkedIn</a><a href="https://lotjitsu.com/">LotJitsu.com</a><a href="#overview">Back to top</a></div></footer>
 <dialog id="viewer" aria-label="Product media"><form method="dialog"><button aria-label="Close" id="close"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></form><div id="media"></div></dialog>
 </body>
 </html>
